@@ -8,8 +8,8 @@ Log of every step. New entries go at the bottom, and the file is pushed after ea
 | 2 | Name and domain check | Done | 2026-12-24 |
 | 3 | Build 1 | Done | 2026-12-24 |
 | 4 | Semrush check: page overlap and Build 2 keywords | Done | 2026-12-24 |
-| 5 | Build 2: six more service pages | **Next** | – |
-| 6 | Build 3: locations | Coming | – |
+| 5 | Build 2: six more service pages | Done | 2026-12-24 |
+| 6 | Build 3: locations | **Next** | – |
 | 7 | Build 4: blog and glossary | Coming | – |
 | 8 | Launch | Coming | – |
 
@@ -39,3 +39,14 @@ Log of every step. New entries go at the bottom, and the file is pushed after ea
 - **Build 2:** AC maintenance and tune-up added, since it has the most local demand of the remaining services.
 - **Name:** the results showed "Wesley Chapel A/C Company" on Yelp. Similar, not identical. Flagged to the owner.
 - Site pages were not changed in this step.
+
+## Step 5: Build 2
+- **New pages (words, main content):** AC not cooling 1,568; AC leaking water 1,558; frozen AC coil 1,505; refrigerant leak 1,642; capacitor replacement about 1,560; AC maintenance and tune-up 1,679. The site now has 21 pages, 19 of them indexable.
+- **Benchmarks:** I Care Air Care's maintenance guide (1,500–1,700 words) and Aire Serv's Wesley Chapel AC repair page (about 1,000 words).
+- **Diagrams:** six new ones, one per page.
+- **Links:** source links sit in the text. Every service page has at least 4 in-text links from other pages. Home, the services hub and the four Build 1 service pages link to the new pages.
+- **Home page:** repair sections shortened, now that each has its own page. About 1,810 words including the service cards.
+- **Audit:** added checks for in-text inbound links (3 or more), repeated sentences of 14 or more words across pages, and in-text source links. 0 issues.
+- **Browser test:** 13 pages at 360, 768 and 1280 px; no sideways scroll or console errors.
+- **Brand:** the owner did not reply on the name, so Wesley Chapel Cooling Pros was kept.
+- **Owner to confirm:** technical statements about how a repair visit works describe normal trade practice, not a LeadSmart promise.

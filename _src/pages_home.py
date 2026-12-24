@@ -100,19 +100,19 @@ def body():
 <p class="answer"><strong>AC repair in Wesley Chapel, FL</strong> covers systems that blow warm air, leak water, freeze up, trip the breaker or won't turn on. {BRAND} is a referral service. Your call or request is connected with an independent local provider, who tests the system and explains what a repair involves.</p>
 
 <h2>What is your AC doing?</h2>
-<p>Most calls start with one of these symptoms. Find yours to see the likely cause and what you can safely check first.</p>
+<p>Find your symptom to see the likely cause and what to check first.</p>
 <div class="tablewrap"><table>
 <thead><tr><th scope="col">What you notice</th><th scope="col">Likely causes</th><th scope="col">Check first</th></tr></thead>
 <tbody>
-<tr><td>Runs, but the air is warm</td><td>Dirty filter or coil, failed capacitor, refrigerant leak, compressor fault</td><td>Thermostat on Cool, clean filter, outdoor fan spinning</td></tr>
+<tr><td><a href="/services/ac-not-cooling/">Runs, but the air is warm</a></td><td>Dirty filter or coil, failed capacitor, refrigerant leak, compressor fault</td><td>Thermostat on Cool, clean filter, outdoor fan spinning</td></tr>
 <tr><td>Won't turn on</td><td>Tripped breaker, full drain pan, dead thermostat, failed contactor</td><td>Breaker, thermostat batteries, water in the pan</td></tr>
 <tr><td>Outdoor unit hums but won't start</td><td>Failed capacitor or fan motor</td><td>Turn it off and call</td></tr>
-<tr><td>Water near the air handler</td><td>Clogged condensate drain, cracked pan, melting ice</td><td>Turn it off and soak up the water</td></tr>
+<tr><td><a href="/services/ac-leaking-water/">Water near the air handler</a></td><td>Clogged condensate drain, cracked pan, melting ice</td><td>Turn it off and soak up the water</td></tr>
 <tr><td>Ice on the copper line or coil</td><td>Low airflow or low refrigerant</td><td>Cooling off, fan on, let it thaw</td></tr>
 <tr><td>Cool but clammy rooms</td><td>Oversized system, short cycles, fan set to On</td><td>Set the fan to Auto</td></tr>
 <tr><td>Breaker trips again and again</td><td>Shorted wiring, failing compressor or motor</td><td>Leave it off and call</td></tr>
 </tbody></table></div>
-<p>Not cooling at all in hot weather? Read <a href="/services/emergency-ac-repair/">emergency AC repair in Wesley Chapel</a>. If the system also heats your home, it may be a heat pump, and <a href="/services/heat-pump-repair/">heat pump repair</a> covers faults that a cooling-only system doesn't have.</p>
+<p>Not cooling at all in hot weather? Read <a href="/services/emergency-ac-repair/">emergency AC repair in Wesley Chapel</a>. If the system also heats your home, see <a href="/services/heat-pump-repair/">heat pump repair</a>.</p>
 {cta_box("AC blowing warm air?", "Call to reach a local provider who can test the system and explain the repair.")}
 
 <h2>How to get AC repair in Wesley Chapel, FL</h2>
@@ -126,24 +126,25 @@ def body():
 
 <h2>Common AC repairs, explained</h2>
 <h3>Capacitor and contactor</h3>
-<p>The capacitor gives the compressor and fan motors the push they need to start. The contactor is the switch that sends them power. Both wear out faster in heat. A humming outdoor unit with a still fan often points to the capacitor. It can hold a charge after the power is off, so it isn't a safe DIY job.</p>
+<p>The capacitor gives the compressor and fan motors the push they need to start. The contactor is the switch that sends them power. A humming outdoor unit with a still fan often points to the capacitor. It can hold a charge with the power off, so it isn't a DIY job. Read about <a href="/services/ac-capacitor-replacement/">AC capacitor replacement</a>.</p>
 <h3>Clogged condensate drain</h3>
-<p>Your AC pulls water out of humid air, and that water has to go somewhere. Algae grows in the drain line and blocks it. The ENERGY STAR checklist warns that {ext(U["estar"], "a plugged drain can cause water damage and raise indoor humidity")}. A repair clears the line, checks the trap and tests the float switch.</p>
+<p>Your AC pulls water out of humid air. Algae can block the line that drains it. The ENERGY STAR checklist warns that {ext(U["estar"], "a plugged drain can cause water damage and raise indoor humidity")}. <a href="/services/ac-leaking-water/">AC water leak repair</a> clears the line, checks the trap and tests the float switch.</p>
 {DRAIN_ART}
 <h3>Refrigerant leak</h3>
-<p>Refrigerant isn't used up like fuel. If the level is low, it leaked. The EPA tells homeowners to ask for {ext(U["epahome"], "leaks to be found and repaired instead of topped off")}. Federal law also {ext(U["epa608"], "bans venting refrigerant on purpose")}, so this work needs a technician with EPA Section 608 credentials.</p>
+<p>Refrigerant isn't used up like fuel. If the level is low, it leaked. The EPA tells homeowners to ask for {ext(U["epahome"], "leaks to be found and repaired instead of topped off")}. Federal law also {ext(U["epa608"], "bans venting refrigerant on purpose")}, so this work needs a technician with EPA Section 608 credentials. See how <a href="/services/ac-refrigerant-leak/">refrigerant leak repair</a> works.</p>
 <h3>Frozen or dirty coil</h3>
-<p>The indoor coil freezes when too little warm air crosses it or when refrigerant is low. The fix depends on the cause: a new filter, a coil cleaning, a blower repair or a leak repair. Thawing the ice alone won't solve it.</p>
+<p>The indoor coil freezes when too little warm air crosses it or when refrigerant is low. Thawing the ice alone won't solve it. Follow the steps for a <a href="/services/frozen-ac-coil/">frozen AC coil</a>.</p>
 <h3>Blower or fan motor</h3>
-<p>Weak airflow, a burning smell or a squeal can mean a failing motor. The provider should check the capacitor and wiring first, because a weak capacitor can look like a bad motor.</p>
+<p>Weak airflow, a burning smell or a squeal can mean a failing motor. A weak capacitor can look the same, so it should be tested first.</p>
 <h3>Leaking ducts</h3>
-<p>One hot room is often a duct problem. The Department of Energy says {ext(U["doe101"], "air lost through ducts accounts for about 30 percent of a cooling system's energy use")}. In attics, a loose joint can dump cold air above the ceiling.</p>
+<p>One hot room is often a duct problem. The Department of Energy says {ext(U["doe101"], "air lost through ducts accounts for about 30 percent of a cooling system's energy use")}.</p>
 
 <h2>Why Wesley Chapel is hard on air conditioners</h2>
 <p>Wesley Chapel grew from about 44,000 people in 2010 to {ext(U["census"], "64,866 in the 2020 Census")}. That growth shapes the repairs people need here.</p>
 <ul>
 <li><strong>Builder systems reach the same age together.</strong> Homes in a subdivision were often built within a few years, with similar equipment. Early 2000s homes may be on a second system. Newer homes in Epperson and Wiregrass Ranch may still have parts coverage, so find your paperwork before you approve a repair.</li>
 <li><strong>Long, humid cooling seasons.</strong> Humidity fills drain lines and feeds algae. The EPA advises keeping {ext(U["epamold"], "indoor humidity below 60 percent")} to limit mold.</li>
+<li><strong>Missed upkeep.</strong> A yearly <a href="/services/ac-maintenance/">AC maintenance visit</a> catches weak parts and slow drains before the hottest weeks.</li>
 <li><strong>Summer storms.</strong> Power surges and brief outages can damage capacitors, contactors and control boards.</li>
 <li><strong>Hot attics.</strong> Ducts, and sometimes the air handler, sit in the hottest part of the house.</li>
 </ul>
@@ -165,7 +166,7 @@ def body():
 
 <h2>Other AC services in Wesley Chapel</h2>
 <div class="cards">{svc_cards}</div>
-<p>See <a href="/services/">all air conditioning services</a>. Building an addition or cooling a garage? Start with <a href="/services/ac-installation/">AC installation in Wesley Chapel</a>.</p>
+<p>See <a href="/services/">all air conditioning services</a>. For a garage or addition, start with <a href="/services/ac-installation/">AC installation</a>.</p>
 
 <h2>Areas served around Wesley Chapel</h2>
 <ul class="areas">{areas}</ul>

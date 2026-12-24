@@ -16,6 +16,7 @@ S_SEER = ("City of Coral Springs, FL: SEER2 minimum efficiency standards", U["se
 
 EMERGENCY = {
     "slug": "emergency-ac-repair",
+    "related": ["ac-not-cooling", "ac-leaking-water", "ac-capacitor-replacement"],
     "title": "Emergency AC Repair in Wesley Chapel, FL | Cooling Pros",
     "desc": f"Emergency AC repair in Wesley Chapel, FL: what to shut off, how to stay safe in the heat and who to call. Call {PHONE_DISPLAY}.",
     "h1": "Emergency AC Repair in Wesley Chapel, FL",
@@ -29,7 +30,7 @@ EMERGENCY = {
         ["No cooling, with a baby, an older adult or a sick person at home", "Urgent in hot weather", "Move them somewhere cool, then call"],
         ["Water dripping through a ceiling", "Urgent: damage is spreading", "System off, catch the water, call"],
         ["Breaker trips again after one reset", "Urgent: electrical fault", "Leave it off and call"],
-        ["Ice on the coil or copper line", "Same day if you can", "Cooling off, fan on, let it thaw"],
+        ["Ice on the coil or copper line", "Same day if you can", '<a href="/services/frozen-ac-coil/">Thaw it safely</a>'],
         ["Weak cooling, but the house stays livable", "Can wait for normal hours", 'Book a regular <a href="/">AC repair</a> visit'],
         ["One room is warmer than the rest", "Not an emergency", "Check vents and the filter, then book a visit"]]},
     "cta1": ("No cooling and the house is heating up?", "Call to be connected with a local AC provider and ask about timing."),
@@ -48,8 +49,8 @@ EMERGENCY = {
          f"""<p>The CDC says {ext(U["cdc65"], "people aged 65 or older are more prone to heat-related health problems")}. They adjust to heat less well, and some medicines make it harder still. Ready.gov adds {ext(U["ready"], "children and people with chronic conditions")} to the list, and notes that humidity makes heat feel worse.</p>
 <p>Don't rely on the thermostat number alone. A closed house with no airflow can become unsafe before it feels extreme. Pets need water and a cool floor too.</p>"""),
         ("What usually causes a sudden AC failure",
-         """<h3>Electrical parts</h3><p>Capacitors and contactors fail most often during long, hot runs. The outdoor unit may hum, click or stay silent. These parts are small and common, so many providers carry them.</p>
-<h3>A drain safety switch doing its job</h3><p>If the drain line clogs, a float switch can shut the whole system down. It looks like a dead AC, but the switch has stopped an overflow. Clearing the line and the pan often restores cooling.</p>
+         """<h3>Electrical parts</h3><p><a href="/services/ac-capacitor-replacement/">Capacitors</a> and contactors fail most often during long, hot runs. The outdoor unit may hum, click or stay silent. These parts are small and common, so many providers carry them.</p>
+<h3>A drain safety switch doing its job</h3><p>If the drain line clogs, a float switch can shut the whole system down. It looks like a dead AC, but the switch has stopped an overflow. Clearing the line and the pan often restores cooling. See <a href="/services/ac-leaking-water/">AC water leak repair</a>.</p>
 <h3>Storm and surge damage</h3><p>A lightning strike nearby or a rough power return can burn a control board or contactor. If the power has just come back, wait about five minutes before you switch cooling on. That lets pressures settle and protects the compressor.</p>
 <h3>Compressor failure</h3><p>A hard-starting compressor may trip the breaker every time. Repeated resets can turn a repair into a replacement.</p>"""),
         ("If the system can't be fixed on the first visit",
@@ -57,7 +58,7 @@ EMERGENCY = {
 <ul><li>Is it safe to run the system at all until the part arrives?</li><li>Which part is needed, and when is it expected?</li><li>Is there a loan or rental portable unit, or should you buy one for a bedroom?</li><li>Is the part under the maker's warranty?</li></ul>
 <p>You don't have to choose a whole new system that same evening. If replacement comes up, ask for the diagnosis in writing and compare options on the <a href="/services/ac-replacement/">AC replacement page</a>.</p>"""),
         ("How to avoid the next breakdown",
-         f"""<p>ENERGY STAR's {ext(U["estar"], "maintenance checklist")} covers the parts behind many summer failures: electrical connections, the condensate drain, both coils and the refrigerant level. A check in early spring finds a weak capacitor before the first long hot spell. Between visits, change the filter and look at the drain pan once a month in summer.</p>""")],
+         f"""<p>ENERGY STAR's {ext(U["estar"], "maintenance checklist")} covers the parts behind many summer failures: electrical connections, the condensate drain, both coils and the refrigerant level. An <a href="/services/ac-maintenance/">AC tune-up in early spring</a> finds a weak capacitor before the first long hot spell. Between visits, change the filter and look at the drain pan once a month in summer.</p>""")],
     "cta2": ("Breaker tripped a second time?", "Leave it off. Call to reach a local provider who can find the fault."),
     "cost_h": "What affects the cost of an urgent repair",
     "cost": [("Timing", "evening, weekend and holiday visits may carry an extra charge."), ("Diagnostic fee", "ask whether it is credited toward the repair."), ("The failed part", "a capacitor is minor; a compressor is major."), ("Water damage", "drying and ceiling repairs are separate from the AC work."), ("Warranty", "covered parts can still leave you with labor to pay.")],
@@ -85,6 +86,7 @@ EMERGENCY = {
 
 REPLACEMENT = {
     "slug": "ac-replacement",
+    "related": ["ac-installation", "ac-refrigerant-leak", "heat-pump-repair"],
     "title": "AC Replacement in Wesley Chapel, FL | Cooling Pros",
     "desc": f"AC replacement in Wesley Chapel, FL: repair or replace, SEER2, new refrigerants, Pasco County permits and rebates. Call {PHONE_DISPLAY}.",
     "h1": "AC Replacement in Wesley Chapel, FL",
@@ -95,7 +97,7 @@ REPLACEMENT = {
     "table": {"head": ["What you have", "Usually points to", "Why"], "rows": [
         ["Under 10 years old, one failed part", "Repair", "The rest of the system has life left"],
         ["Compressor failed, warranty still active", "Repair or replace: price both", "The part may be covered, but labor and refrigerant may not be"],
-        ["Compressor or coil failed, more than 10 years old", "Replace", "A major part costs a lot on aging equipment"],
+        ["Compressor failed or <a href=\"/services/ac-refrigerant-leak/\">coil leaking</a>, more than 10 years old", "Replace", "A major part costs a lot on aging equipment"],
         ["Uses R-22 refrigerant", "Replace", "R-22 is no longer made or imported in the U.S."],
         ["Third repair in two summers", "Replace", "Several parts are wearing out together"],
         ["Rooms stay humid or uneven", "Check sizing and ducts first", "A new unit on bad ducts keeps the same problem"]]},
@@ -158,6 +160,7 @@ REPLACEMENT = {
 
 INSTALLATION = {
     "slug": "ac-installation",
+    "related": ["ac-replacement", "heat-pump-repair", "ac-maintenance"],
     "title": "AC Installation in Wesley Chapel, FL | Cooling Pros",
     "desc": f"AC installation in Wesley Chapel, FL for additions, garages, lanais and new homes: system types, sizing, ducts and permits. Call {PHONE_DISPLAY}.",
     "h1": "AC Installation in Wesley Chapel, FL",
@@ -238,6 +241,7 @@ HP_ART = """<figure><svg viewBox="0 0 720 250" width="720" height="250" role="im
 
 HEATPUMP = {
     "slug": "heat-pump-repair",
+    "related": ["ac-maintenance", "frozen-ac-coil", "ac-replacement"],
     "title": "Heat Pump Repair in Wesley Chapel, FL | Cooling Pros",
     "desc": f"Heat pump repair in Wesley Chapel, FL: no heat, no cooling, ice, stuck reversing valves and high bills explained. Call {PHONE_DISPLAY}.",
     "h1": "Heat Pump Repair in Wesley Chapel, FL",
@@ -278,10 +282,10 @@ HEATPUMP = {
          """<p>A heat pump sends out air that is warm but not hot, often below body temperature by the time it reaches you. It runs for longer and heats more gently than a furnace. That isn't a fault by itself.</p>
 <p>Call if the house keeps getting colder, if the system never reaches the setpoint on a mild day or if the Aux light stays on. Avoid big night setbacks. Raising the setpoint several degrees at once can switch on the costly heat strips.</p>"""),
         ("Heat pump care for a two-season system",
-         f"""<p>A heat pump works in summer and winter, so it gets less rest than a cooling-only unit. ENERGY STAR's {ext(U["estar"], "maintenance checklist")} covers both seasons. A check in spring and another in fall is a sensible rhythm. Ask for the defrost cycle and the heat strips to be tested in the fall visit, since they aren't used all summer.</p>
+         f"""<p>A heat pump works in summer and winter, so it gets less rest than a cooling-only unit. ENERGY STAR's {ext(U["estar"], "maintenance checklist")} covers both seasons. <a href="/services/ac-maintenance/">Maintenance visits</a> in spring and fall are a sensible rhythm. Ask for the defrost cycle and the heat strips to be tested in the fall visit, since they aren't used all summer.</p>
 <p>Keep plants and mulch at least two feet from the outdoor unit, and change the filter all year.</p>"""),
         ("Repair the heat pump or replace it?",
-         f"""<p>Capacitors, sensors, boards and drain clogs are usually worth repairing. A failed compressor, a leaking coil or a bad reversing valve on a unit more than 10 years old deserves a second quote. The refrigerant matters too: {ext(U["nahb"], "new systems use R-32 or R-454B")}, and those refrigerants can't go into an R-410A system. The <a href="/services/ac-replacement/">AC replacement guide</a> covers SEER2, rebates and permits. For heat pumps, compare the HSPF2 heating rating as well.</p>""")],
+         f"""<p>Capacitors, sensors, boards and drain clogs are usually worth repairing. A failed compressor, a <a href="/services/ac-refrigerant-leak/">leaking coil</a> or a bad reversing valve on a unit more than 10 years old deserves a second quote. The refrigerant matters too: {ext(U["nahb"], "new systems use R-32 or R-454B")}, and those refrigerants can't go into an R-410A system. The <a href="/services/ac-replacement/">AC replacement guide</a> covers SEER2, rebates and permits. For heat pumps, compare the HSPF2 heating rating as well.</p>""")],
     "cta2": ("Outdoor unit covered in ice?", "Switch it off, don't chip the ice, and call to reach a local provider."),
     "cost_h": "What affects heat pump repair cost",
     "cost": [("The part", "a sensor or capacitor is minor; a reversing valve or compressor is major."), ("Refrigerant work", "sealed-system repairs need recovery, brazing and a recharge."), ("Ducted or ductless", "mini-split boards and motors are often brand-specific."), ("Access", "attic air handlers take more time."), ("Warranty", "parts may be covered for longer if the unit was registered.")],

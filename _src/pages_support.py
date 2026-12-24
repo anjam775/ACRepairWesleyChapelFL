@@ -16,8 +16,8 @@ def simple(url, title, desc, h1, inner, trail, page_type="WebPage", extra_nodes=
 def services_hub():
     url = "/services/"
     title = "AC Services in Wesley Chapel, FL | Cooling Pros"
-    desc = ("AC services in Wesley Chapel, FL: repair, urgent repair, replacement, installation and heat pump repair, "
-            "with help choosing the right one.")
+    desc = ("AC services in Wesley Chapel, FL: repair, maintenance, leaks, frozen coils, replacement, installation "
+            "and heat pumps, with help choosing the right one.")
     cards = '<a class="card" href="/"><h3>AC Repair</h3><p>Warm air, leaks, frozen coils and units that won\'t start.</p><span class="more">AC repair in Wesley Chapel</span></a>' + "".join(
         f'<a class="card" href="/services/{s}/"><h3>{esc(n)}</h3><p>{esc(d)}</p><span class="more">{esc(n)} in Wesley Chapel</span></a>'
         for s, n, d in SERVICES)
@@ -28,6 +28,12 @@ def services_hub():
 <ul class="checks">
 <li><strong>The AC runs but something is wrong:</strong> start with <a href="/">AC repair in Wesley Chapel</a> and match your symptom.</li>
 <li><strong>No cooling in dangerous heat, water through a ceiling or a burning smell:</strong> go to <a href="/services/emergency-ac-repair/">emergency AC repair</a>.</li>
+<li><strong>It runs, but the house stays warm:</strong> work through <a href="/services/ac-not-cooling/">AC not cooling</a>.</li>
+<li><strong>There is a puddle or a ceiling stain:</strong> see <a href="/services/ac-leaking-water/">AC leaking water</a>.</li>
+<li><strong>You can see ice:</strong> follow the thaw steps for a <a href="/services/frozen-ac-coil/">frozen AC coil</a>.</li>
+<li><strong>It was topped off and is low again:</strong> read about <a href="/services/ac-refrigerant-leak/">refrigerant leaks</a>.</li>
+<li><strong>The outdoor unit hums but won't start:</strong> it may need a <a href="/services/ac-capacitor-replacement/">new capacitor</a>.</li>
+<li><strong>Nothing is wrong yet:</strong> plan a spring <a href="/services/ac-maintenance/">AC tune-up</a>.</li>
 <li><strong>An old system with a large repair quote:</strong> compare your options on <a href="/services/ac-replacement/">AC replacement</a>.</li>
 <li><strong>A garage, addition or new home with no cooling yet:</strong> read <a href="/services/ac-installation/">AC installation</a>.</li>
 <li><strong>The same unit heats and cools, and one mode has failed:</strong> see <a href="/services/heat-pump-repair/">heat pump repair</a>.</li>

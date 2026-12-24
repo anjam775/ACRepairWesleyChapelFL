@@ -148,6 +148,31 @@ def main():
     for k, v in list(titles.items()) + list(metas.items()):
         if len(v) > 1:
             issues.append(f"duplicate title/meta on {v}")
+    # in-text inbound links (inside <p>, <li>, <td> of <main>; cards, nav and footer excluded) and repeated sentences
+    inbound, sents = {}, {}
+    for f in files:
+        rel = "/" + os.path.relpath(f, ROOT).replace("index.html", "")
+        m = re.search(r"<main.*?</main>", open(f, encoding="utf-8").read(), re.S).group(0)
+        m = re.sub(r'<a class="(?:card|btn)[^>]*>.*?</a>', "", m, flags=re.S)
+        for l in set(re.findall(r'href="(/services/[^"#]+/)"', m)):
+            if l != rel:
+                inbound.setdefault(l, set()).add(rel)
+        for blk in re.findall(r"<(?:p|li|td)[^>]*>(.*?)</(?:p|li|td)>", m, re.S):
+            for s in re.split(r"(?<=[.!?])\s+", re.sub(r"<[^>]+>", "", blk)):
+                if len(s.split()) >= 14:
+                    sents.setdefault(s.strip(), set()).add(rel)
+        if rel.startswith("/services/") and rel != "/services/" and len(re.findall(r'<p[^>]*>(?:(?!</p>).)*href="https', m, re.S)) < 2:
+            issues.append(f"{rel}: fewer than 2 paragraphs with source links")
+    print("\nIn-text inbound links per service page:")
+    for r in sorted(existing):
+        if r.startswith("/services/") and r != "/services/":
+            n = len(inbound.get(r, ()))
+            print(f"  {r} {n}")
+            if n < 3:
+                issues.append(f"{r}: only {n} in-text inbound links")
+    for s, pg in sents.items():
+        if len(pg) > 1:
+            issues.append(f"repeated sentence on {sorted(pg)}: {s[:90]}")
     print("\nLinks to pages not built yet (expected until later builds):")
     for x in sorted(pending):
         print("  ", x)

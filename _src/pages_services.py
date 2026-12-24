@@ -23,7 +23,7 @@ def render(p):
     cost = "".join(f"<li><strong>{esc(a)}:</strong> {b}</li>" for a, b in p["cost"])
     related = "".join(
         f'<a class="card" href="/services/{s}/"><h3>{esc(n)}</h3><p>{esc(d)}</p><span class="more">{esc(n)} in Wesley Chapel</span></a>'
-        for s, n, d in SERVICES if s != p["slug"])
+        for s, n, d in SERVICES if s in p["related"])
     h = f"""
 <section class="hero svc"><div class="wrap">
 <h1>{esc(p['h1'])}</h1>
@@ -36,6 +36,7 @@ def render(p):
 <p class="answer"><strong>Quick answer:</strong> {p['quick']}</p>
 <h2>{esc(p['table_h'])}</h2>
 {table(p['table'])}
+{p.get('art', '')}
 {cta_box(*p['cta1'])}
 <h2>{esc(p['included_h'])}</h2>
 <ul class="checks">{li(p['included'])}</ul>

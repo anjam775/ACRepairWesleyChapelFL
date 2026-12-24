@@ -5,10 +5,10 @@
 
 | | Step | State |
 |---|---|---|
-| Previous | Step 3: Build 1 (home, 4 services, hub, legal and trust pages) | Done, audit 0 issues |
-| Current | Step 4: Semrush check of page overlap and Build 2 keywords | Done |
-| Next | Step 5: Build 2, six more service pages | Waiting for owner's go-ahead |
-| Coming | Build 3 locations, Build 4 blog and glossary, then launch | Planned |
+| Previous | Step 4: Semrush check of page overlap and Build 2 keywords | Done |
+| Current | Step 5: Build 2, six more service pages (10 in total) | Done, audit 0 issues |
+| Next | Step 6: Build 3, locations hub and area pages | Ready to start |
+| Coming | Build 4 blog and glossary, then launch | Planned |
 
 ## Working rules
 - Update STATUS.md and RECORD-REGISTER.md after every step or build, then push all files to `main`.
@@ -28,4 +28,4 @@
 - Confirm the LeadSmart call flow announces recording at the start. Florida needs everyone's consent.
 - Confirm Anjam Javed as the owner named on the legal pages.
 - Have a Florida lawyer confirm the referral wording is enough under the contractor advertising rules.
-- Photos: Build 1 uses drawn diagrams. Pexels photos can be added in Build 2.
+- Photos: every page uses drawn diagrams so far. The build workspace cannot download from Pexels, so attach photos if you want them added.

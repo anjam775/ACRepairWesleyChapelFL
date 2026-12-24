@@ -1,6 +1,6 @@
 # Wesley Chapel Cooling Pros: Site Plan
 
-**Status:** Approved 2026-12-24. Build 1 done.
+**Status:** Approved 2026-12-24. Builds 1 and 2 done.
 **Rules followed:** "Local Service Site SEO Criteria & AI Prompt" and LeadSmart referral wording.
 
 ## 1. Intake
@@ -58,12 +58,14 @@
 | onehourheatandair.com Wesley Chapel | 600–800 words | No permits, licensing, SEER2, refrigerant or humidity advice |
 | rmrairconditioning.com heat pumps | about 1,200 words | Strong on parts and sizing; the reason our heat pump page runs longer |
 | trustacree.com | Could not be read | Recheck |
+| icareaircare.com AC maintenance guide | 1,500–1,700 words | No sources, no drain-clog signs, thin on humidity and warranty |
+| aireserv.com Wesley Chapel AC repair | about 1,000 words | Nothing on water leaks, frozen coils or capacitors |
 
 ## 6. Builds
 | Build | Pages |
 |---|---|
 | 1 (done) | Home, services hub, 4 services, about, contact, legal and trust pages, technical files |
-| 2 (proposed) | AC maintenance and tune-up, AC not cooling, AC leaking water, frozen coil, refrigerant leak, capacitor |
+| 2 (done) | AC maintenance and tune-up, AC not cooling, AC leaking water, frozen coil, refrigerant leak, capacitor |
 | 3 | Locations hub, Wesley Chapel neighborhood pages, Zephyrhills, Lutz, Land O' Lakes, Dade City |
 | 4 | Blog hub, posts, glossary |
 | 5 | Launch: phone, domain, Resend, Cloudflare Pages, Search Console, Bing |
