@@ -11,7 +11,6 @@ Log of every step. New entries go at the bottom, and the file is pushed after ea
 | 5 | Build 2: six more service pages | Done | 2026-12-24 |
 | 6 | Build 3: locations hub and seven area pages | Done | 2026-12-24 |
 | 7 | Build 4: blog hub, posts, glossary | **Next** | – |
-| 7 | Build 4: blog and glossary | Coming | – |
 | 8 | Launch | Coming | – |
 
 ## Step 1: Niche and city selection
