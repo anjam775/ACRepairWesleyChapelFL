@@ -6,7 +6,7 @@
 ## 1. Intake
 | Item | Value | Status |
 |---|---|---|
-| Brand | Wesley Chapel Cooling Pros | No business with this exact name found in web search, 2026-12-24 |
+| Brand | Wesley Chapel Cooling Pros | No exact match found, 2026-12-24. A similar name exists: "Wesley Chapel A/C Company" (Yelp listing). Owner to decide |
 | Domain | acrepairwesleychapelfl.us | Available at Spaceship on 2026-12-24 ($4.14 first year, renews $6.48). **Not bought yet** |
 | Repo | github.com/anjam775/ACRepairWesleyChapelFL | Confirmed |
 | Niche / city | AC repair, Wesley Chapel, FL (Pasco County, unincorporated) | Confirmed |
@@ -36,10 +36,21 @@
 | air conditioning installation wesley chapel / + fl | 110 / 90 | 6 / 2 | $59.89 / – | /services/ac-installation/ |
 | heat pump repair wesley chapel / + fl | 90 / 90 | 4 / 0 | – | /services/heat-pump-repair/ |
 
+**Build 2 keywords (Semrush, 2026-12-24)**
+| Keyword | Volume | KD |
+|---|---|---|
+| ac maintenance wesley chapel / + fl | 70 / 20 | 10 / – |
+| ac tune up wesley chapel | 50 | 2 |
+| ac troubleshooting wesley chapel (misspelled "toubleshooting" / correct) | 40 / 20 | 14 / – |
+| ac not cooling wesley chapel | 20 | – |
+| ac leaking water wesley chapel | 10 | – |
+| frozen coil, refrigerant leak, capacitor + wesley chapel | not in the first 100 results | – |
+
 ## 4. Cannibalization guards
 - The home page owns "AC repair". There is no separate AC repair service page; /ac-repair and /services/ac-repair redirect home.
 - Replacement = swapping worn-out equipment. Installation = cooling a space that has none.
-- **To check:** SERP overlap of replacement vs installation. Semrush blocked it on 2026-12-24 (too many active sessions). If Google shows the same results for both, merge the two pages.
+- **Checked 2026-12-24 (Semrush in Chrome):** replacement and installation share 5 of 10 ranking URLs. Replacement and emergency repair share 6 of 10, and replacement and "ac repair wesley chapel fl" share 5. Google shows the same general city pages for nearly every AC search here, so overlap does not single out this pair.
+- **Decision:** keep the two pages separate, because the jobs and content differ. Review in Search Console 8–12 weeks after launch, and merge them if both rank for the same searches or swap places.
 
 ## 5. Competitors
 | Page | Main text (est.) | Gaps |
@@ -52,7 +63,7 @@
 | Build | Pages |
 |---|---|
 | 1 (done) | Home, services hub, 4 services, about, contact, legal and trust pages, technical files |
-| 2 | More repair services: AC not cooling, AC leaking water, frozen coil, refrigerant leak, capacitor, thermostat, AC maintenance (final list after keyword check) |
+| 2 (proposed) | AC maintenance and tune-up, AC not cooling, AC leaking water, frozen coil, refrigerant leak, capacitor |
 | 3 | Locations hub, Wesley Chapel neighborhood pages, Zephyrhills, Lutz, Land O' Lakes, Dade City |
 | 4 | Blog hub, posts, glossary |
 | 5 | Launch: phone, domain, Resend, Cloudflare Pages, Search Console, Bing |

@@ -7,10 +7,11 @@ Log of every step. New entries go at the bottom, and the file is pushed after ea
 | 1 | Niche and city selection | Done | 2026-12-22 to 12-24 |
 | 2 | Name and domain check | Done | 2026-12-24 |
 | 3 | Build 1 | Done | 2026-12-24 |
-| 4 | Build 2: more repair services | **Next** | – |
-| 5 | Build 3: locations | Coming | – |
-| 6 | Build 4: blog and glossary | Coming | – |
-| 7 | Launch | Coming | – |
+| 4 | Semrush check: page overlap and Build 2 keywords | Done | 2026-12-24 |
+| 5 | Build 2: six more service pages | **Next** | – |
+| 6 | Build 3: locations | Coming | – |
+| 7 | Build 4: blog and glossary | Coming | – |
+| 8 | Launch | Coming | – |
 
 ## Step 1: Niche and city selection
 - LeadSmart coverage data and Semrush (browser) pointed to Wesley Chapel: low difficulty, high CPC and $96.25 top payout in all three ZIPs.
@@ -30,3 +31,11 @@ Log of every step. New entries go at the bottom, and the file is pushed after ea
 - **Schema:** Organization, WebSite, HVACBusiness (no address, hours or ratings), Service, WebPage, FAQPage, BreadcrumbList, CollectionPage.
 - **Checks:** audit 0 issues, no broken internal links; 10 pages tested at 360, 768 and 1280 px with no sideways scroll or console errors; form validation message works. Live email sending is untested until Resend is set up.
 - **Not done:** the SERP check of replacement vs installation. Semrush showed a "too many active sessions" warning that mentioned a temporary block, so it was left alone.
+
+## Step 4: Semrush check in the owner's Chrome
+- Done in Chrome at the owner's request. No session warning appeared.
+- **Overlap (exact URLs in the top 10):** replacement vs installation 5; replacement vs emergency repair 6; replacement vs "ac repair wesley chapel fl" 5 (that list is from 2026-12-22).
+- **Decision:** keep AC replacement and AC installation as separate pages; review in Search Console after launch.
+- **Build 2:** AC maintenance and tune-up added, since it has the most local demand of the remaining services.
+- **Name:** the results showed "Wesley Chapel A/C Company" on Yelp. Similar, not identical. Flagged to the owner.
+- Site pages were not changed in this step.
