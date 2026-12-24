@@ -1,0 +1,32 @@
+# Wesley Chapel Cooling Pros: Record Register
+
+Log of every step. New entries go at the bottom, and the file is pushed after each step or build.
+
+| # | Step | State | Date |
+|---|---|---|---|
+| 1 | Niche and city selection | Done | 2026-12-22 to 12-24 |
+| 2 | Name and domain check | Done | 2026-12-24 |
+| 3 | Build 1 | Done | 2026-12-24 |
+| 4 | Build 2: more repair services | **Next** | – |
+| 5 | Build 3: locations | Coming | – |
+| 6 | Build 4: blog and glossary | Coming | – |
+| 7 | Launch | Coming | – |
+
+## Step 1: Niche and city selection
+- LeadSmart coverage data and Semrush (browser) pointed to Wesley Chapel: low difficulty, high CPC and $96.25 top payout in all three ZIPs.
+- First pick was heat pump repair. Changed to AC repair to avoid overlap with Heat Pump Harbor.
+- Runner-up: furnace repair, Orem, UT (170 searches, KD 6, $99.75).
+
+## Step 2: Name and domain check
+- Brand: no exact match for "Wesley Chapel Cooling Pros" in web search. State business-name and trademark records were not checked.
+- Domain: acrepairwesleychapelfl.us shown as available at Spaceship. Nothing was bought.
+
+## Step 3: Build 1
+- **Pages (15):** home, services hub, emergency AC repair, AC replacement, AC installation, heat pump repair, about, contact, disclaimer, editorial policy, privacy, terms, accessibility, thank-you and 404 (both noindex).
+- **Words (main content):** home 1,724; emergency 1,612; replacement 1,675; installation 1,550; heat pump 1,654. The service pages run over the 1,000–1,500 rule to beat the strongest competitor page read (about 1,200) and cover its gaps.
+- **Local facts used:** Pasco County exempts repair of existing AC equipment from permits but requires them for mechanical work; after-the-fact permits cost double plus at least $50; the 9th Edition (2026) Florida Building Code applies to submissions from 2026-12-31; 2020 population 64,866.
+- **Law on legal pages:** Fla. Stat. § 934.03 (all-party recording consent), § 501.171 (30-day breach notice), § 501.059, § 501.701 et seq.; Pasco County courts.
+- **Design:** built on the Scottsdale Heater Pros generator with a new teal and coral palette, new logo, and three diagrams made for this site.
+- **Schema:** Organization, WebSite, HVACBusiness (no address, hours or ratings), Service, WebPage, FAQPage, BreadcrumbList, CollectionPage.
+- **Checks:** audit 0 issues, no broken internal links; 10 pages tested at 360, 768 and 1280 px with no sideways scroll or console errors; form validation message works. Live email sending is untested until Resend is set up.
+- **Not done:** the SERP check of replacement vs installation. Semrush showed a "too many active sessions" warning that mentioned a temporary block, so it was left alone.
