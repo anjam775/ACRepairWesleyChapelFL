@@ -104,6 +104,7 @@ https://:project.pages.dev/*
 REDIRECTS = """/index.html / 301
 /home / 301
 /services /services/ 301
+/locations /locations/ 301
 /ac-repair / 301
 /services/ac-repair / 301
 /services/ac-repair/ / 301

@@ -54,15 +54,41 @@ SERVICES = [
      "No heat, no cooling, ice on the coil and stuck reversing valves."),
 ]
 
-# Areas covered, shown as plain text until their location pages are built (Build 3).
-AREAS = [
-    ("Meadow Pointe, Wiregrass Ranch & Saddlebrook", "33543"),
-    ("Seven Oaks, Lexington Oaks & Quail Hollow", "33544"),
-    ("Epperson, Watergrass & Chapel Pines", "33545"),
-    ("Zephyrhills", "33540, 33541, 33542"),
-    ("Lutz", "33548, 33549"),
-    ("Land O' Lakes & Dade City", "Pasco County"),
+# slug, name, ZIP codes
+LOCATIONS = [
+    ("meadow-pointe-wiregrass-ranch-saddlebrook", "Meadow Pointe, Wiregrass Ranch & Saddlebrook", "33543"),
+    ("seven-oaks-lexington-oaks-quail-hollow", "Seven Oaks, Lexington Oaks & Quail Hollow", "33544"),
+    ("epperson-watergrass-chapel-pines", "Epperson, Watergrass & Chapel Pines", "33545"),
+    ("zephyrhills", "Zephyrhills", "33540, 33541, 33542"),
+    ("lutz", "Lutz", "33548, 33549, 33558, 33559"),
+    ("land-o-lakes", "Land O' Lakes", "34637, 34638, 34639"),
+    ("dade-city", "Dade City", "33523, 33525, 33574, 33576"),
 ]
+
+# Place names in "Local note" text that link to their area page (first mention per page).
+PLACES = {
+    "Meadow Pointe": 0, "Wiregrass Ranch": 0, "Saddlebrook": 0, "Seven Oaks": 1, "Lexington Oaks": 1, "Quail Hollow": 1,
+    "Epperson": 2, "Watergrass": 2, "Chapel Pines": 2, "Union Park": 2, "Zephyrhills": 3, "Lutz": 4,
+    "Land O' Lakes": 5, "Dade City": 6,
+}
+
+
+def link_places(text):
+    """Link the first place name for each area page, leaving existing links alone."""
+    done = set()
+    for name in sorted(PLACES, key=lambda n: text.find(n) if n in text else 10 ** 6):
+        slug = LOCATIONS[PLACES[name]][0]
+        if slug in done or name not in text:
+            continue
+        parts = re.split(r"(<a\b.*?</a>)", text, flags=re.S)
+        for k, part in enumerate(parts):
+            if not part.startswith("<a") and name in part:
+                parts[k] = part.replace(name, f'<a href="/locations/{slug}/">{name}</a>', 1)
+                done.add(slug)
+                break
+        text = "".join(parts)
+    return text
+
 
 DISCLOSURE = (
     f"Referral disclosure: {BRAND} is a referral service and does not perform air conditioning, heating "
@@ -156,6 +182,7 @@ def breadcrumb_schema(trail, url):
 
 def header_html():
     svc = "".join(f'<li><a href="/services/{s}/">{esc(n)}</a></li>' for s, n, _ in SERVICES)
+    loc = "".join(f'<li><a href="/locations/{s}/">{esc(n)}</a></li>' for s, n, _ in LOCATIONS)
     return f"""<a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap hbar">
 <a class="logo" href="/" aria-label="{BRAND} home">{LOGO_SVG}<span>{BRAND}</span></a>
@@ -163,6 +190,7 @@ def header_html():
 <nav class="main" id="mainnav" aria-label="Main"><ul>
 <li><a href="/">AC Repair</a></li>
 <li class="dd"><a href="/services/">Services</a><ul class="sub">{svc}</ul></li>
+<li class="dd"><a href="/locations/">Locations</a><ul class="sub">{loc}</ul></li>
 <li><a href="/about/">About</a></li>
 <li><a href="/contact/">Contact</a></li>
 </ul></nav>
@@ -179,7 +207,7 @@ def social_html():
 
 def footer_html():
     svc = "".join(f'<li><a href="/services/{s}/">{esc(n)}</a></li>' for s, n, _ in SERVICES)
-    areas = "".join(f"<li>{esc(n)}</li>" for n, _ in AREAS)
+    areas = "".join(f'<li><a href="/locations/{s}/">{esc(n)}</a></li>' for s, n, _ in LOCATIONS)
     return f"""<section class="callband"><div class="wrap">
 <h2>AC trouble in Wesley Chapel?</h2>
 <p>Call to be connected with an independent local air conditioning provider serving Wesley Chapel and east Pasco County.</p>

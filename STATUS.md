@@ -5,10 +5,10 @@
 
 | | Step | State |
 |---|---|---|
-| Previous | Step 4: Semrush check of page overlap and Build 2 keywords | Done |
-| Current | Step 5: Build 2, six more service pages (10 in total) | Done, audit 0 issues |
-| Next | Step 6: Build 3, locations hub and area pages | Ready to start |
-| Coming | Build 4 blog and glossary, then launch | Planned |
+| Previous | Step 5: Build 2, six more service pages (10 in total) | Done |
+| Current | Step 6: Build 3, locations hub and seven area pages | Done, audit 0 issues |
+| Next | Step 7: Build 4, blog hub, first posts and glossary | Ready to start |
+| Coming | Launch: domain, phone number, form setup, Search Console | Waiting on open items |
 
 ## Working rules
 - Update STATUS.md and RECORD-REGISTER.md after every step or build, then push all files to `main`.
@@ -22,6 +22,7 @@
 - Form variables: RESEND_API_KEY (secret), LEAD_TO_EMAIL, LEAD_FROM_EMAIL.
 
 ## Open items (owner)
+- Payouts fell: the Wesley Chapel ZIPs showed $96.25 on 2026-12-22 and $63 to $72.45 on 2026-12-24 (see PLAN.md). Confirm the live rate with LeadSmart.
 - Buy acrepairwesleychapelfl.us (available on 2026-12-24).
 - Decide whether the brand is too close to "Wesley Chapel A/C Company", a business listed on Yelp, before buying the domain.
 - Real phone number to replace (800) 555-0199. Do not launch with the placeholder.

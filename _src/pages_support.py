@@ -63,7 +63,7 @@ def about():
 <h2>How the content is written</h2>
 <p>Pages are researched from primary sources such as Pasco County, the {ext(U["cilb"], "Florida Department of Business and Professional Regulation")}, the Department of Energy, ENERGY STAR and the EPA. Each service page lists its sources. Prices are never invented, and the site does not publish reviews or ratings it cannot verify. Read the <a href="/editorial-policy/">editorial policy</a>.</p>
 <h2>Areas covered</h2>
-<p>Wesley Chapel ZIP codes 33543, 33544 and 33545, including Meadow Pointe, Seven Oaks, Wiregrass Ranch, Saddlebrook, Lexington Oaks, Quail Hollow, Epperson and Watergrass, plus Zephyrhills, Lutz, Land O' Lakes and Dade City.</p>
+<p>Wesley Chapel ZIP codes 33543, 33544 and 33545, including Meadow Pointe, Seven Oaks, Wiregrass Ranch, Saddlebrook, Lexington Oaks, Quail Hollow, Epperson and Watergrass, plus <a href="/locations/zephyrhills/">Zephyrhills</a>, <a href="/locations/lutz/">Lutz</a>, <a href="/locations/land-o-lakes/">Land O' Lakes</a> and <a href="/locations/dade-city/">Dade City</a>. See <a href="/locations/">all areas served</a>.</p>
 <h2>How to reach {BRAND}</h2>
 <p>Call <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a> or use the <a href="/contact/">contact form</a>. Read the <a href="/disclaimer/">disclaimer</a> to see how referrals work.</p>"""
     node = {"@type": "AboutPage", "@id": DOMAIN + url + "#webpage", "url": DOMAIN + url, "name": title,
@@ -295,7 +295,7 @@ def not_found():
     desc = "The page you were looking for could not be found. Find AC services in Wesley Chapel, FL."
     inner = f"""<p class="lead">That page could not be found. It may have moved.</p>
 <ul><li><a href="/">AC repair in Wesley Chapel, FL (home)</a></li><li><a href="/services/">All AC services</a></li>
-<li><a href="/services/emergency-ac-repair/">Emergency AC repair</a></li><li><a href="/contact/">Contact</a></li></ul>
+<li><a href="/services/emergency-ac-repair/">Emergency AC repair</a></li><li><a href="/locations/">Areas served</a></li><li><a href="/contact/">Contact</a></li></ul>
 <p>Or call <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a>.</p>"""
     return simple(url, title, desc, "Page not found", inner, None, robots="noindex,follow")
 

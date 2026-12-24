@@ -21,6 +21,7 @@ def render(p):
         if i == 1:
             gaps += cta_box(*p["cta2"])
     cost = "".join(f"<li><strong>{esc(a)}:</strong> {b}</li>" for a, b in p["cost"])
+    pills = "".join(f'<li><a href="/locations/{s}/">{esc(n)}</a></li>' for s, n, _ in LOCATIONS)
     related = "".join(
         f'<a class="card" href="/services/{s}/"><h3>{esc(n)}</h3><p>{esc(d)}</p><span class="more">{esc(n)} in Wesley Chapel</span></a>'
         for s, n, d in SERVICES if s in p["related"])
@@ -51,13 +52,15 @@ def render(p):
 <div><h3>Call a provider when</h3><ul class="checks">{li(p['diy_pro'])}</ul></div></div>
 <h2>{esc(p['legal_h'])}</h2>
 {p['legal']}
-<p class="localnote"><strong>Local note:</strong> {p['local']}</p>
+<p class="localnote"><strong>Local note:</strong> {link_places(p['local'])}</p>
 {cta_box(*p['cta3'])}
 {faq_html(p['faqs'], name + ' questions')}
 <section class="sources"><h2>Sources</h2><ul>{li(f'<a href="{u}" rel="noopener">{esc(t)}</a>' for t, u in p['sources'])}</ul>
 <p class="reviewed">Last reviewed {LAST_REVIEWED}. General information only. See the <a href="/editorial-policy/">editorial policy</a>.</p></section>
 <h2>Related AC services</h2>
 <div class="cards"><a class="card" href="/"><h3>AC Repair</h3><p>Symptoms, common repairs and what they involve.</p><span class="more">AC repair in Wesley Chapel</span></a>{related}</div>
+<h2>{esc(name)} near you</h2>
+<ul class="pills">{pills}</ul>
 </div>"""
     service_node = {
         "@type": "Service", "@id": DOMAIN + url + "#service", "name": p["h1"], "serviceType": p["service_type"],

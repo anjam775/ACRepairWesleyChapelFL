@@ -114,7 +114,7 @@ def main():
         for b in BANNED:
             if b in low:
                 issues.append(f"{rel}: banned wording '{b}'")
-        for m in WE_PAT.finditer(full):
+        for m in WE_PAT.finditer(re.sub(r"\bUS (?=\d)", "Highway ", full)):
             ctx = full[max(0, m.start() - 30): m.end() + 30].replace("\n", " ")
             issues.append(f"{rel}: first-person '{m.group(0)}' … {ctx}")
         lic = [m.start() for m in re.finditer(r"licens", low)]
@@ -154,18 +154,19 @@ def main():
         rel = "/" + os.path.relpath(f, ROOT).replace("index.html", "")
         m = re.search(r"<main.*?</main>", open(f, encoding="utf-8").read(), re.S).group(0)
         m = re.sub(r'<a class="(?:card|btn)[^>]*>.*?</a>', "", m, flags=re.S)
-        for l in set(re.findall(r'href="(/services/[^"#]+/)"', m)):
+        m = re.sub(r'<ul class="(?:pills|areas)">.*?</ul>', "", m, flags=re.S)
+        for l in set(re.findall(r'href="(/(?:services|locations)/[^"#]+/)"', m)):
             if l != rel:
                 inbound.setdefault(l, set()).add(rel)
         for blk in re.findall(r"<(?:p|li|td)[^>]*>(.*?)</(?:p|li|td)>", m, re.S):
             for s in re.split(r"(?<=[.!?])\s+", re.sub(r"<[^>]+>", "", blk)):
                 if len(s.split()) >= 14:
                     sents.setdefault(s.strip(), set()).add(rel)
-        if rel.startswith("/services/") and rel != "/services/" and len(re.findall(r'<p[^>]*>(?:(?!</p>).)*href="https', m, re.S)) < 2:
+        if re.match(r"/(services|locations)/.+", rel) and len(re.findall(r'<p[^>]*>(?:(?!</p>).)*href="https', m, re.S)) < 2:
             issues.append(f"{rel}: fewer than 2 paragraphs with source links")
-    print("\nIn-text inbound links per service page:")
+    print("\nIn-text inbound links per service and location page:")
     for r in sorted(existing):
-        if r.startswith("/services/") and r != "/services/":
+        if re.match(r"/(services|locations)/.+", r):
             n = len(inbound.get(r, ()))
             print(f"  {r} {n}")
             if n < 3:
@@ -173,6 +174,23 @@ def main():
     for s, pg in sents.items():
         if len(pg) > 1:
             issues.append(f"repeated sentence on {sorted(pg)}: {s[:90]}")
+    # location pages: share of 5-word shingles not found on any other location page (target 60%+)
+    sh = {}
+    for f in files:
+        rel = "/" + os.path.relpath(f, ROOT).replace("index.html", "")
+        if re.match(r"/locations/.+", rel):
+            m = re.search(r"<main.*?</main>", open(f, encoding="utf-8").read(), re.S).group(0)
+            w = re.findall(r"[a-z0-9']+", re.sub(r"<[^>]+>", " ", m).lower())
+            sh[rel] = {tuple(w[i:i + 5]) for i in range(len(w) - 4)}
+            if not re.search(r"\b3[34]\d{3}\b", m) or "Pasco County" not in m:
+                issues.append(f"{rel}: ZIP or county missing")
+    print("\nLocation page uniqueness:")
+    for r, s in sorted(sh.items()):
+        others = set().union(*(v for k, v in sh.items() if k != r))
+        u = 100 * len(s - others) / len(s)
+        print(f"  {r} {u:.0f}%")
+        if u < 60:
+            issues.append(f"{r}: only {u:.0f}% unique")
     print("\nLinks to pages not built yet (expected until later builds):")
     for x in sorted(pending):
         print("  ", x)

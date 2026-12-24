@@ -9,7 +9,8 @@ Log of every step. New entries go at the bottom, and the file is pushed after ea
 | 3 | Build 1 | Done | 2026-12-24 |
 | 4 | Semrush check: page overlap and Build 2 keywords | Done | 2026-12-24 |
 | 5 | Build 2: six more service pages | Done | 2026-12-24 |
-| 6 | Build 3: locations | **Next** | – |
+| 6 | Build 3: locations hub and seven area pages | Done | 2026-12-24 |
+| 7 | Build 4: blog hub, posts, glossary | **Next** | – |
 | 7 | Build 4: blog and glossary | Coming | – |
 | 8 | Launch | Coming | – |
 
@@ -50,3 +51,15 @@ Log of every step. New entries go at the bottom, and the file is pushed after ea
 - **Browser test:** 13 pages at 360, 768 and 1280 px; no sideways scroll or console errors.
 - **Brand:** the owner did not reply on the name, so Wesley Chapel Cooling Pros was kept.
 - **Owner to confirm:** technical statements about how a repair visit works describe normal trade practice, not a LeadSmart promise.
+
+## Step 6: Build 3
+- **New pages (8):** locations hub; Meadow Pointe, Wiregrass Ranch and Saddlebrook (33543); Seven Oaks, Lexington Oaks and Quail Hollow (33544); Epperson, Watergrass and Chapel Pines (33545); Zephyrhills; Lutz; Land O' Lakes; Dade City with San Antonio and St. Leo. The site now has 29 pages, 27 of them indexable.
+- **Words (main content):** area pages 817 to about 940 (rule: 800 to 1,200).
+- **Uniqueness:** 85% to 89% of five-word phrases on each area page appear on no other area page (rule: 60% or more).
+- **Local angle per page:** condo and HOA rules; two-story homes; new-home warranties; manufactured homes and seasonal owners; Hillsborough vs Pasco permits; storm damage; older homes, mini-splits and city permits.
+- **Permit facts checked:** Dade City issues AC permits in the city and building permits for San Antonio and St. Leo; Zephyrhills has its own building department; Hillsborough exempts minor part replacement and lets emergency replacement permits be filed by the next working business day.
+- **Links:** Locations menu, footer, home, services hub, and place names in the service pages' local notes now link to the area pages. Each area page has at least 4 in-text inbound links.
+- **Audit:** new checks for area pages (uniqueness, ZIP, county, inbound links, source links). 0 issues.
+- **Browser test:** all 28 page folders at 360, 768 and 1280 px; no sideways scroll or console errors.
+- **Payouts:** coverage data showed lower top payouts than on 2026-12-22. PLAN.md updated.
+- **Not verified:** statements on typical local AC faults are based on housing age and type, not on service records.

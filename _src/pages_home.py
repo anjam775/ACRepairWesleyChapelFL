@@ -64,7 +64,7 @@ FAQS = [
      "that is more than 10 years old is a good reason to compare quotes for both."),
     ("Which areas around Wesley Chapel are covered?",
      "Requests are connected with providers for ZIP codes 33543, 33544 and 33545, plus Zephyrhills, Lutz, Land O' Lakes "
-     "and Dade City. Coverage depends on the provider."),
+     'and Dade City. See <a href="/locations/">all areas served</a>.'),
 ]
 
 SOURCES = [
@@ -83,7 +83,7 @@ def body():
     svc_cards = "".join(
         f'<a class="card" href="/services/{s}/"><h3>{esc(n)}</h3><p>{esc(d)}</p><span class="more">{esc(n)} in Wesley Chapel</span></a>'
         for s, n, d in SERVICES)
-    areas = "".join(f'<li>{esc(n)} <span class="zip">{esc(z)}</span></li>' for n, z in AREAS)
+    areas = "".join(f'<li><a href="/locations/{s}/">AC repair in {esc(n)}</a> <span class="zip">{esc(z)}</span></li>' for s, n, z in LOCATIONS)
     sources = "".join(f'<li><a href="{u}" rel="noopener">{esc(t)}</a></li>' for t, u in SOURCES)
     return f"""
 <section class="hero"><div class="wrap grid">
@@ -142,7 +142,7 @@ def body():
 <h2>Why Wesley Chapel is hard on air conditioners</h2>
 <p>Wesley Chapel grew from about 44,000 people in 2010 to {ext(U["census"], "64,866 in the 2020 Census")}. That growth shapes the repairs people need here.</p>
 <ul>
-<li><strong>Builder systems reach the same age together.</strong> Homes in a subdivision were often built within a few years, with similar equipment. Early 2000s homes may be on a second system. Newer homes in Epperson and Wiregrass Ranch may still have parts coverage, so find your paperwork before you approve a repair.</li>
+<li><strong>Builder systems reach the same age together.</strong> Homes in a subdivision were often built within a few years, with similar equipment. Early 2000s homes may be on a second system. Newer homes in <a href="/locations/epperson-watergrass-chapel-pines/">Epperson and Watergrass</a> may still have parts coverage, so check first.</li>
 <li><strong>Long, humid cooling seasons.</strong> Humidity fills drain lines and feeds algae. The EPA advises keeping {ext(U["epamold"], "indoor humidity below 60 percent")} to limit mold.</li>
 <li><strong>Missed upkeep.</strong> A yearly <a href="/services/ac-maintenance/">AC maintenance visit</a> catches weak parts and slow drains before the hottest weeks.</li>
 <li><strong>Summer storms.</strong> Power surges and brief outages can damage capacitors, contactors and control boards.</li>
